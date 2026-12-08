@@ -3,305 +3,34 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>OFID: Ontological Framework of Imbricated Degrees</title>
-
-  <!-- SEO -->
-  <meta name="description" content="Minimal ontological framework clarifying the distinction between global physical reality and regime-dependent accessibility, and its implications for quantum coherence, decoherence, and causal structure." />
-  <meta name="keywords" content="OFID, ontological framework, imbricated degrees, accessibility, reconstructibility, quantum foundations, decoherence, causal horizons, structural limits, quantum gravity" />
+  <title>Ontological Framework of Imbricated Degrees (OFID) (Text 1)</title>
+  <meta name="description" content="A minimal ontology of physical reality: real degrees organized into levels of accessibility, where accessibility is not a criterion of existence. Its current geometric form is a brane inside a classical four-dimensional bulk." />
   <meta name="author" content="Alex Chenuaud" />
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="OFID: Ontological Framework of Imbricated Degrees" />
-  <meta property="og:description" content="Minimal ontological framework clarifying the distinction between global physical reality and regime-dependent accessibility, and its implications for quantum coherence and causal structure." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://alexsasfrance.github.io/OFID-framework/ofid-framework.html" />
-
-  <!-- (optionnel) -->
-
-  <!-- Twitter -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="OFID: Ontological Framework of Imbricated Degrees" />
-  <meta name="twitter:description" content="Minimal ontological framework clarifying global reality versus local accessibility and its implications for quantum coherence and decoherence." />
-
-  <!-- Canonical -->
-  <link rel="canonical" href="https://alexsasfrance.github.io/OFID-framework/ofid-framework.html" />
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon.png">
-  <link rel="shortcut icon" href="favicon1.ico">
-
-  <style>
-    :root {
-      --bg: #f5f7fa;
-      --panel: #ffffff;
-      --soft: #f8fafc;
-      --text: #1f2937;
-      --muted: #667085;
-      --line: #d7dee7;
-      --line-soft: #e8edf3;
-      --link: #1d4f91;
-      --link-hover: #163d71;
-      --shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
-      --radius: 14px;
-    }
-
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-
-    body {
-      margin: 0;
-      background: linear-gradient(to bottom, #f8fafc 0%, #f5f7fa 100%);
-      color: var(--text);
-      font-family: Georgia, "Times New Roman", serif;
-      line-height: 1.72;
-    }
-
-    .navbar {
-      position: sticky;
-      top: 0;
-      background: rgba(255, 255, 255, 0.85);
-      backdrop-filter: blur(6px);
-      border-bottom: 1px solid var(--line);
-      z-index: 100;
-    }
-
-    .nav-container {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 12px 20px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .nav-logo {
-      font-family: Arial, Helvetica, sans-serif;
-      font-weight: 600;
-      color: #111827;
-      text-decoration: none;
-    }
-
-    .nav-links a {
-      margin-left: 18px;
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 0.95rem;
-      color: var(--muted);
-      text-decoration: none;
-    }
-
-    .nav-links a:hover {
-      color: var(--text);
-    }
-
-    .nav-links a.active {
-      color: #111827;
-      font-weight: 600;
-    }
-
-    .container {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 42px 20px 64px;
-    }
-
-    .hero, .section-card {
-      background: var(--panel);
-      border: 1px solid var(--line-soft);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-    }
-
-    .hero {
-      padding: 34px 34px 30px;
-      margin-bottom: 26px;
-    }
-
-    .section-card {
-      padding: 30px 34px;
-      margin-top: 26px;
-    }
-
-    h1, h2, h3, h4 { margin-top: 0; }
-
-    h1, h2, h3 {
-      font-family: Arial, Helvetica, sans-serif;
-      letter-spacing: -0.01em;
-      color: #111827;
-    }
-
-    h1 {
-      font-size: 2.2rem;
-      line-height: 1.15;
-      margin-bottom: 12px;
-      max-width: 860px;
-    }
-
-    h2 {
-      font-size: 1.65rem;
-      margin-bottom: 18px;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--line);
-    }
-
-    h3 {
-      font-size: 1.16rem;
-      margin-top: 26px;
-      margin-bottom: 8px;
-    }
-
-    h4 {
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 0.09em;
-      color: var(--muted);
-      margin-top: 22px;
-      margin-bottom: 10px;
-    }
-
-    p {
-      margin: 0 0 15px 0;
-      font-size: 1rem;
-    }
-
-    .subtitle {
-      margin-bottom: 24px;
-      color: var(--muted);
-      font-style: italic;
-      font-size: 0.98rem;
-    }
-
-    a {
-      color: var(--link);
-      text-decoration: none;
-    }
-
-    a:hover {
-      color: var(--link-hover);
-      text-decoration: underline;
-    }
-
-    .resource-box {
-      margin-top: 22px;
-      background: var(--soft);
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 14px 16px;
-    }
-
-    .resource-box p {
-      margin-bottom: 8px;
-      font-size: 0.97rem;
-    }
-
-    .resource-box p:last-child {
-      margin-bottom: 0;
-    }
-
-    .resource-label {
-      font-family: Arial, Helvetica, sans-serif;
-      font-weight: 600;
-      color: #374151;
-    }
-
-    .keywords {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 10px;
-    }
-
-    .keywords span {
-      display: inline-block;
-      padding: 7px 12px;
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      background: #fbfcfe;
-      color: #475467;
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 0.9rem;
-      line-height: 1.2;
-    }
-
-    .top-rule {
-      height: 4px;
-      width: 84px;
-      border-radius: 999px;
-      background: #d9e3ef;
-      margin-bottom: 18px;
-    }
-
-    .cta-box {
-      margin-top: 24px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .cta-button {
-      display: inline-block;
-      padding: 11px 18px;
-      border-radius: 10px;
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 0.98rem;
-      font-weight: 600;
-      text-decoration: none;
-      transition: transform 0.08s ease, box-shadow 0.08s ease;
-    }
-
-    .cta-button.primary {
-      background: #1d4f91;
-      color: #ffffff;
-      border: 1px solid #1d4f91;
-    }
-
-    .cta-button.secondary {
-      background: #f8fafc;
-      color: #1d4f91;
-      border: 1px solid var(--line);
-    }
-
-    .cta-button:hover {
-      transform: translateY(-1px);
-      text-decoration: none;
-      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
-    }
-
-    @media (max-width: 720px) {
-      .container { padding: 24px 14px 40px; }
-      .hero, .section-card { padding: 22px 18px; }
-      h1 { font-size: 1.85rem; }
-      h2 { font-size: 1.4rem; }
-      body { line-height: 1.66; }
-    }
-    .byline {
-      margin: -14px 0 22px;
-      color: var(--muted);
-      font-size: 0.95rem;
-      line-height: 1.55;
-    }
-
-    .byline a {
-      color: var(--link);
-    }
-
-    .status-note {
-      margin: 0 0 22px;
-      padding: 14px 16px;
-      border: 1px solid var(--line);
-      border-left: 4px solid #b7791f;
-      border-radius: 10px;
-      background: var(--soft);
-      font-size: 0.97rem;
-      line-height: 1.6;
-    }
-  </style>
   <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://alexsasfrance.github.io/OFID-framework/ofid-framework.html" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="shortcut icon" href="favicon1.ico" />
+  <link rel="stylesheet" href="style.css" />
+
+  <meta name="citation_title" content="Ontological Framework of Imbricated Degrees (OFID): Minimal Ontology of Physical Reality and Informational Accessibility" />
+  <meta name="citation_author" content="Chenuaud, Alex" />
+  <meta name="citation_author_orcid" content="0009-0002-8297-8063" />
+  <meta name="citation_publication_date" content="2026/12/07" />
+  <meta name="citation_publisher" content="Zenodo" />
+  <meta name="citation_doi" content="10.5281/zenodo.24928143" />
+  <meta name="citation_pdf_url" content="https://zenodo.org/records/24928143/files/OFID_Ontological_Framework_Imbricated_Degrees.pdf" />
+  <meta name="citation_abstract_html_url" content="https://alexsasfrance.github.io/OFID-framework/ofid-framework.html" />
+  <meta name="citation_language" content="en" />
+  <meta name="citation_keywords" content="quantum decoherence; entanglement; gravitational horizons; quantum measurement; quantum information accessibility; open quantum systems; quantum-classical transition" />
+
+  <meta property="og:title" content="Ontological Framework of Imbricated Degrees (OFID) (Text 1)" />
+  <meta property="og:description" content="A minimal ontology of physical reality and informational accessibility." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://alexsasfrance.github.io/OFID-framework/ofid-framework.html" />
   <meta property="og:image" content="https://alexsasfrance.github.io/OFID-framework/og-image.png" />
-  <meta name="twitter:image" content="https://alexsasfrance.github.io/OFID-framework/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "OFID – Ontological Framework of Imbricated Degrees", "name": "OFID – Ontological Framework of Imbricated Degrees", "author": {"@type": "Person", "name": "Alex Chenuaud", "sameAs": "https://orcid.org/0009-0002-8297-8063"}, "inLanguage": "en", "datePublished": "2026-03-04", "dateModified": "2026-09-02", "description": "A minimal ontological framework distinguishing global physical reality from regime-dependent accessibility, with implications for decoherence, entanglement, measurement and causal horizons.", "identifier": "https://doi.org/10.5281/zenodo.18868538", "sameAs": "https://doi.org/10.5281/zenodo.18868538", "url": "https://alexsasfrance.github.io/OFID-framework/ofid-framework.html", "isPartOf": {"@type": "WebSite", "name": "OFID framework", "url": "https://alexsasfrance.github.io/OFID-framework/"}, "keywords": "OFID, ontological framework, imbricated degrees, accessibility, reconstructibility, quantum foundations, decoherence, causal horizons"}
+  {"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Ontological Framework of Imbricated Degrees (OFID): Minimal Ontology of Physical Reality and Informational Accessibility", "author": {"@type": "Person", "name": "Alex Chenuaud", "sameAs": "https://orcid.org/0009-0002-8297-8063"}, "datePublished": "2026-12-07", "version": "December 2026", "inLanguage": "en", "identifier": "https://doi.org/10.5281/zenodo.24928143", "sameAs": "https://doi.org/10.5281/zenodo.24928143", "url": "https://alexsasfrance.github.io/OFID-framework/ofid-framework.html", "publisher": {"@type": "Organization", "name": "Zenodo"}, "keywords": "OFID, quantum decoherence, entanglement, gravitational horizons, quantum measurement, quantum information accessibility"}
   </script>
 </head>
 <body>
@@ -309,10 +38,12 @@
     <div class="nav-container">
       <a href="index.html" class="nav-logo">OFID framework</a>
       <div class="nav-links">
-        <a href="overview.html">Overview</a>
-        <a href="index.html">Experimental</a>
-        <a href="ofid-g.html">OFID-G</a>
-        <a href="ofid-framework.html" class="active">OFID</a>
+        <a href="index.html">Texts</a>
+        <a href="brane-cosmology.html">Cosmology</a>
+        <a href="quantum-interface.html">Quantum</a>
+        <a href="confinement.html">Confinement</a>
+        <a href="imbricated-degrees.html">Synthesis</a>
+        <a href="ofid-framework.html" class="active">Ontology</a>
       </div>
     </div>
   </nav>
@@ -320,156 +51,77 @@
   <main class="container">
     <section class="hero">
       <div class="top-rule"></div>
-      <h1>OFID – Ontological Framework of Imbricated Degrees</h1>
-      <p class="subtitle">Conceptual foundation of the OFID framework</p>
-      <p class="byline">Alex Chenuaud · Independent researcher, France · <a href="https://orcid.org/0009-0002-8297-8063" target="_blank" rel="noopener">ORCID 0009-0002-8297-8063</a><br>Preprint, version of 2 September 2026</p>
+      <p class="eyebrow">Text 1 · Ontology</p>
+      <h1>Ontological Framework of Imbricated Degrees (OFID)</h1>
+      <p class="subtitle">Minimal ontology of physical reality and informational accessibility</p>
+      <p class="byline">Alex Chenuaud · December 2026 version, 7 December 2026 · Zenodo</p>
 
       <p>
-        This page presents OFID as a minimal ontological framework designed to clarify the relation
-        between global physical reality and regime-dependent local accessibility, without modifying
-        the formalism of quantum mechanics or general relativity.
+        Physical reality consists of real degrees organized into levels of accessibility, and accessibility is not a
+        criterion of existence. The framework is derived from structural features already present in contemporary
+        physics, including decoherence, entanglement and gravitational horizons, which indicate a dissociation between
+        global states and effective local descriptions.
       </p>
-
-      <p><em>
-        In simple terms, OFID states that physical reality may extend beyond what can be locally observed,
-        due to the existence of structurally inaccessible degrees of freedom.
-      </em></p>
-
       <p>
-        The problem addressed by OFID is whether the apparent limits of quantum coherence, information
-        accessibility, and causal structure reflect incomplete knowledge, or instead reveal a deeper
-        structural property of physical reality. OFID approaches this question by proposing that such limits may arise from intrinsic constraints on accessibility rather than from incomplete dynamics.
+        Rather than introducing new dynamics, the approach makes explicit an implicit structural constraint: physical
+        reality may include degrees of freedom that are causally active yet inaccessible within a given observational regime.
       </p>
 
       <div class="cta-box">
-        <a href="https://doi.org/10.5281/zenodo.18868538" target="_blank" class="cta-button primary">
-          View the paper
-        </a>
-        <a href="https://doi.org/10.5281/zenodo.18868538" target="_blank" class="cta-button secondary">
-          View on Zenodo
-        </a>
+        <a href="https://zenodo.org/records/24928143/files/OFID_Ontological_Framework_Imbricated_Degrees.pdf" target="_blank" rel="noopener" class="cta-button primary">Read the PDF</a>
+        <a href="https://doi.org/10.5281/zenodo.24928143" target="_blank" rel="noopener" class="cta-button secondary">Zenodo record</a>
       </div>
     </section>
 
     <section class="section-card">
-      <h2>Overview</h2>
-
+      <h2>Current form</h2>
       <p>
-        OFID proposes that physically real but structurally inaccessible degrees of freedom may impose
-        fundamental limits on the reconstructibility of quantum coherence and on the completeness of
-        local physical descriptions, without modifying the underlying dynamical laws.
+        The ontology and the axioms OFID-P, OFID-M and OFID-D are maintained. Their current, geometric form is given in
+        <a href="imbricated-degrees.html">Text 8</a>: our universe is a brane (D3) inside a classical four-dimensional bulk
+        (D4), and the inaccessible degrees are the extension of quantum states into that bulk.
       </p>
+      <ul>
+        <li>The braneworld is fitted to cosmological data in <a href="brane-cosmology.html">Text 5</a>.</li>
+        <li>Measurement and the Born rule are obtained from the brane–bulk interface in <a href="quantum-interface.html">Text 6</a>.</li>
+        <li>Confinement is read through the same interface in <a href="confinement.html">Text 7</a>.</li>
+      </ul>
+    </section>
 
+    <section class="section-card">
+      <h2>What changed since the first versions</h2>
+      <ul>
+        <li>The gravitational loss of coherence of OFID-G exists in the current model, but lies many orders of magnitude below any laboratory sensitivity. In the laboratory, the model is quantum mechanics.</li>
+        <li>The deviations expected near horizons are withdrawn.</li>
+        <li>Gravity is no longer unmodified: the bulk changes it at cosmological distances.</li>
+      </ul>
       <p>
-        Its objective is not to introduce a new physical theory, a collapse mechanism, or an interpretative
-        alteration of the quantum formalism. Instead, it makes explicit a structural distinction between
-        global ontological reality and the descriptions accessible from a given local regime.
-      </p>
-
-      <p>
-        In this framework, decoherence, indeterminacy, entanglement, causal horizons, and related forms
-        of irreversibility are interpreted as manifestations of structural limitations of accessibility
-        rather than as indicators of incomplete physical reality.
+        The empirical content of the framework now lies in cosmology (Text 5) and in two commitments, no objective
+        collapse and gravity that entangles (Text 6).
       </p>
     </section>
 
     <section class="section-card">
-      <h2>Core conceptual claim</h2>
-
-      <p>
-        The central ontological claim of OFID is that accessibility is not a criterion of existence.
-        What is observable from a given regime does not exhaust what is physically real.
-      </p>
-
-      <p>
-        This dissociation between reality and accessibility is not introduced as a speculative addition,
-        but extracted from structures already present in contemporary physics: partial trace in quantum
-        mechanics, effective irreversibility in decoherence, entanglement-induced non-reconstructibility,
-        and causal boundaries such as black hole or cosmological horizons.
-      </p>
-
-      <p>
-        These cases differ in kind — inaccessibility of principle (causal horizons), inaccessibility relative to a regime
-        (partial trace, decoherence, entanglement), and empirically contingent inaccessibility (dark matter, whose gravitational
-        effects are observed today while the reality that generates them is not) — yet they share one ontological status:
-        something real and causally active that is not reducible to the locally accessible description.
-      </p>
-
-      <p>
-        OFID therefore proposes a minimal ontology in which reality may remain globally coherent while
-        local descriptions are necessarily partial and regime-dependent.
-      </p>
-    </section>
-
-    <section class="section-card">
-      <h2>Interpretive scope</h2>
-
-      <p>
-        Within OFID, quantum superposition is not understood as the coexistence of contradictory values,
-        but as an effective local description of a richer global state. Likewise, measurement does not
-        introduce a new fundamental dynamical process, but corresponds to a change in the structure of
-        accessibility.
-      </p>
-
-      <p>
-        The framework also provides a unified perspective on phenomena often treated separately, including
-        decoherence, entanglement, black holes, and informational boundaries, by analyzing them in terms
-        of the same underlying distinction between global reality and local descriptive access.
-      </p>
-
-      <p>
-        In this sense, OFID does not replace standard physical mechanisms such as environmental decoherence,
-        but clarifies the ontological conditions under which such mechanisms appear operationally complete
-        from a local point of view.
-      </p>
-    </section>
-
-    <section class="section-card">
-      <h2>From ontology to testability</h2>
-
-      <p>
-        Although OFID is primarily ontological, it is not intended to remain purely interpretative.
-        Its empirical relevance is addressed through the identification of a falsifiable criterion based
-        on the reconstructibility of quantum coherence.
-      </p>
-
-      <p>
-        This experimentally testable extension is developed in <a href="ofid-g.html">OFID-G</a>, which
-        formulates a regime-relative operational notion of local reconstructibility. The corresponding
-        experimental implementation is developed in the <a href="index.html">Experimental</a> page.
-      </p>
-
-      <p>
-        OFID should therefore be understood not as a closed conceptual endpoint, but as the ontological
-        foundation of a program that progresses from structural clarification toward operational testing.
-      </p>
-    </section>
-
-    <section class="section-card">
-      <h2>Main preprint</h2>
-
+      <h2>Files and citation</h2>
       <div class="resource-box">
-        <p><span class="resource-label">📄 DOI:</span> <a href="https://doi.org/10.5281/zenodo.18868538" target="_blank">10.5281/zenodo.18868538</a></p>
-        <p><span class="resource-label">Zenodo:</span> <a href="https://doi.org/10.5281/zenodo.18868538" target="_blank">View on Zenodo</a></p>
+        <p><span class="resource-label">This version:</span> <a href="https://doi.org/10.5281/zenodo.24928143" target="_blank" rel="noopener">10.5281/zenodo.24928143</a></p>
+        <p><span class="resource-label">All versions:</span> <a href="https://doi.org/10.5281/zenodo.18868538" target="_blank" rel="noopener">10.5281/zenodo.18868538</a></p>
       </div>
-    </section>
-
-    <section class="section-card">
-      <h4>Keywords</h4>
+      <h4>BibTeX</h4>
+<pre class="cite">@misc{chenuaud2026ofid,
+  author    = {Chenuaud, Alex},
+  title     = {Ontological Framework of Imbricated Degrees (OFID):
+               Minimal Ontology of Physical Reality and
+               Informational Accessibility},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24928143}
+}</pre>
       <div class="keywords">
-        <span>OFID</span>
-        <span>ontological framework</span>
-        <span>imbricated degrees</span>
-        <span>information accessibility</span>
-        <span>reconstructibility</span>
-        <span>quantum foundations</span>
-        <span>decoherence</span>
-        <span>black holes</span>
-        <span>structural limits</span>
-        <span>quantum gravity</span>
+        <span>OFID</span><span>quantum decoherence</span><span>entanglement</span><span>gravitational horizons</span>
+        <span>quantum measurement</span><span>information accessibility</span>
       </div>
     </section>
   </main>
-  <script data-goatcounter="https://ofid.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <footer>Alex Chenuaud · ORCID <a href="https://orcid.org/0009-0002-8297-8063" target="_blank" rel="noopener">0009-0002-8297-8063</a> · Last updated 9 December 2026.</footer>
 </body>
 </html>
