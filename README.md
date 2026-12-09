@@ -6,13 +6,13 @@ Alex Chenuaud, independent researcher, France · ORCID [0009-0002-8297-8063](htt
 
 ## Texts
 
-All texts are on Zenodo with their code. Current versions are dated 7 December 2026.
+All texts are on Zenodo with their code. Current versions are dated 7 December 2026 (Text 7: 9 December 2026).
 
 | Text | Title | This version | All versions |
 |---|---|---|---|
 | 5 | Evolving Dark Energy on a Brane between Two Closed Caps: Fits to the Planck spectra, DESI DR2 and recalibrated DES supernovae | [10.5281/zenodo.24933696](https://doi.org/10.5281/zenodo.24933696) (v2) | [10.5281/zenodo.24917244](https://doi.org/10.5281/zenodo.24917244) |
 | 6 | Quantum Mechanics as the Mechanics of a Brane–Bulk Interface: Measurement, the Born rule and two commitments in a closed braneworld | [10.5281/zenodo.24933697](https://doi.org/10.5281/zenodo.24933697) (v2) | [10.5281/zenodo.24926856](https://doi.org/10.5281/zenodo.24926856) |
-| 7 | Confinement from a Brane–Bulk Step: A Bag Scale and the Colour Group Inherited from the Birth of the Brane | [10.5281/zenodo.24933698](https://doi.org/10.5281/zenodo.24933698) (v2) | [10.5281/zenodo.24926860](https://doi.org/10.5281/zenodo.24926860) |
+| 7 | Confinement from a Brane–Bulk Step: A Bag Scale and the Colour Group Inherited from the Birth of the Brane | [10.5281/zenodo.24998679](https://doi.org/10.5281/zenodo.24998679) (v3, 9 December 2026) | [10.5281/zenodo.24926860](https://doi.org/10.5281/zenodo.24926860) |
 | 8 | Imbricated Degrees on a Closed Braneworld: Quantum Interface, Birth of Our Universe and Dark Matter | [10.5281/zenodo.24933699](https://doi.org/10.5281/zenodo.24933699) (v2) | [10.5281/zenodo.24926862](https://doi.org/10.5281/zenodo.24926862) |
 | 1 | Ontological Framework of Imbricated Degrees (OFID): Minimal Ontology of Physical Reality and Informational Accessibility | [10.5281/zenodo.24928143](https://doi.org/10.5281/zenodo.24928143) | [10.5281/zenodo.18868538](https://doi.org/10.5281/zenodo.18868538) |
 | 2 | Structural Non-Reconstructibility in Quantum Systems: Operational Formulation of OFID-G | [10.5281/zenodo.24928144](https://doi.org/10.5281/zenodo.24928144) (v9) | [10.5281/zenodo.19094656](https://doi.org/10.5281/zenodo.19094656) |
